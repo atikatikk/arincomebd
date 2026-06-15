@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AR INCOME BD - Official</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: white;
+      min-height: 100vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85)),
+                  url('background.jpg') center/cover no-repeat fixed;
+      background-attachment: fixed;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      padding: 100px 0 80px;
+      flex-wrap: wrap;
+    }
+
+    .left-side {
+      flex: 1;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 50px 40px;
+      border-radius: 20px;
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(0, 255, 136, 0.2);
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #ffd700;
+      margin-bottom: 10px;
+      text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+    }
+
+    .subtitle {
+      font-size: 1.35rem;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      color: #e0f2ff;
+    }
+
+    .join-btn {
+      display: inline-block;
+      background: linear-gradient(45deg, #00ff88, #00cc66);
+      color: black;
+      font-size: 1.5rem;
+      font-weight: bold;
+      padding: 18px 55px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 10px 35px rgba(0, 255, 136, 0.5);
+      transition: all 0.3s;
+    }
+
+    .join-btn:hover {
+      transform: scale(1.08);
+      box-shadow: 0 15px 40px rgba(0, 255, 136, 0.7);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div class="left-side">
+        <h1>AR INCOME BD</h1>
+        <p class="subtitle">স্মার্ট ইনভেস্টিং ও অনলাইন ইনকামের সেরা প্ল্যাটফর্ম।<br>
+        দৈনিক আপডেট, সেরা স্ট্র্যাটেজি এবং এক্সপার্ট গাইডেন্স পান।</p>
+        
+        <a href="https://t.me/ARINCOMEBDTOP" target="_blank" class="join-btn">
+          🚀 Telegram Channel-এ জয়েন করুন
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p><strong>Telegram:</strong> <a href="https://t.me/ARINCOMEBDTOP" target="_blank" style="color:#00ff88;">https://t.me/ARINCOMEBDTOP</a></p>
+  </footer>
+</body>
+</html>
